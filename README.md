@@ -36,7 +36,7 @@
   <a href="https://www.linkedin.com/in/caineivanbautista"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://caineirb.qzz.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="mailto:caineivanr.bautista@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Working-2ea44f?style=for-the-badge" />
 </p>
 
 ---
